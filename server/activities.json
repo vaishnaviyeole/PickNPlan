@@ -1,0 +1,984 @@
+[
+  {
+    "id": 1,
+    "title": "Tech Quiz Challenge",
+    "description": "A knowledge-based competition focused on technology, innovation, and current trends in engineering. Participants go through multiple rounds including rapid-fire, visual identification, and problem-solving, helping them enhance awareness of the technical world while building confidence under pressure.",
+    "rules": [
+      "Team of 2 members",
+      "No mobile phones allowed",
+      "Multiple rounds",
+      "No negative marking",
+      "Quizmaster decision final"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Coding Hackathon",
+    "description": "An intense coding event where students collaborate to build innovative software solutions within a limited time. It promotes teamwork, creativity, and problem-solving skills while exposing participants to real-world development challenges.",
+    "rules": [
+      "Team of 2-4 members",
+      "Duration: 24 hours",
+      "Original ideas only",
+      "Internet allowed",
+      "Judging based on innovation"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Robotics Arena",
+    "description": "Participants design and build robots to complete specific tasks in a competitive arena. This event tests engineering skills, creativity, and the ability to solve real-time challenges under pressure.",
+    "rules": [
+      "Team participation allowed",
+      "Task-based rounds",
+      "No damage to arena",
+      "Time-bound tasks",
+      "Winner by performance"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Debate Competition",
+    "description": "A platform for students to express their opinions on trending topics while showcasing critical thinking and communication skills. It enhances confidence, reasoning ability, and public speaking.",
+    "rules": [
+      "Team of 2",
+      "Time limit per speaker",
+      "No interruptions",
+      "Topics given on spot",
+      "Judges decision final"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Group Dance Competition",
+    "description": "Teams perform energetic and synchronized dance routines based on themes. This event highlights creativity, teamwork, and stage presence, making it one of the most exciting fest attractions.",
+    "rules": [
+      "Team size: 5-12",
+      "Time limit: 8 minutes",
+      "Theme required",
+      "Props allowed",
+      "Judges decision final"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Treasure Hunt",
+    "description": "A fun-filled adventure where teams solve clues and complete tasks to reach the final treasure. It encourages teamwork, logical thinking, and quick decision-making.",
+    "rules": [
+      "Team event",
+      "Follow given clues",
+      "No unfair means",
+      "Time-based challenge",
+      "Winner reaches first"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Stand-up Comedy",
+    "description": "Participants perform humorous acts to entertain the audience while showcasing creativity and confidence. It promotes originality and spontaneous thinking.",
+    "rules": [
+      "Solo participation",
+      "Time limit: 5 minutes",
+      "No offensive content",
+      "Original jokes only",
+      "Judging based on humor"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Photography Contest",
+    "description": "Students capture creative photographs based on a theme, highlighting their perspective and storytelling ability. It enhances artistic vision and technical skills.",
+    "rules": [
+      "Theme-based entries",
+      "Original photos only",
+      "Basic editing allowed",
+      "Submit before deadline",
+      "Judging on creativity"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Gaming Tournament",
+    "description": "A competitive gaming event where participants showcase their skills in popular games. It creates an exciting environment and promotes strategic thinking and teamwork.",
+    "rules": [
+      "Fair play required",
+      "No hacks or cheats",
+      "Elimination rounds",
+      "Solo/team formats",
+      "Winner by score"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Fashion Show",
+    "description": "Participants walk the ramp showcasing style, creativity, and confidence based on a specific theme. It highlights personality, presentation skills, and teamwork.",
+    "rules": [
+      "Theme required",
+      "Team participation allowed",
+      "Time limit applies",
+      "Judging on style",
+      "No vulgar content"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "App Development Challenge",
+    "description": "Participants design and develop innovative mobile or web applications that solve real-world problems. This event encourages creativity, technical skills, and user-focused thinking while simulating real industry development environments.",
+    "rules": [
+      "Team of 2-4 members",
+      "Functional prototype required",
+      "Original idea only",
+      "Time limit applies",
+      "Judging based on usability and innovation"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Paper Presentation",
+    "description": "Students present technical papers on emerging technologies, research topics, or innovative ideas. This event enhances research skills, confidence, and the ability to communicate complex ideas effectively.",
+    "rules": [
+      "Individual or team of 2",
+      "Time limit: 10 minutes",
+      "PPT mandatory",
+      "Original content required",
+      "Judges decision final"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Poster Making Competition",
+    "description": "Participants create visually appealing posters based on a given theme. It promotes creativity, awareness, and artistic skills while encouraging students to express ideas effectively.",
+    "rules": [
+      "Theme based",
+      "Time limit: 1 hour",
+      "Use of colors allowed",
+      "Original work only",
+      "Judging on creativity and clarity"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Short Film Making",
+    "description": "Teams create short films showcasing storytelling, direction, and editing skills. This event blends creativity with technical execution and encourages collaborative work.",
+    "rules": [
+      "Team participation allowed",
+      "Max duration: 10 minutes",
+      "Original content only",
+      "No plagiarism",
+      "Judging on story and execution"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "LAN Gaming Battle",
+    "description": "A multiplayer gaming competition conducted over a local network where teams compete in popular esports titles. It enhances teamwork, strategy, and quick decision-making.",
+    "rules": [
+      "Team format",
+      "Fair play required",
+      "No cheating",
+      "Game rules apply",
+      "Winner by match score"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Open Mic Event",
+    "description": "A platform for students to showcase talents like poetry, music, storytelling, or comedy. It promotes confidence and creativity in a relaxed and engaging environment.",
+    "rules": [
+      "Solo performance",
+      "Time limit: 5 minutes",
+      "Any art form allowed",
+      "No offensive content",
+      "Audience engagement matters"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "BGMI Tournament",
+    "description": "A competitive battle royale gaming event where teams compete strategically to survive and win. It is one of the most popular events among students.",
+    "rules": [
+      "Squad format",
+      "No hacks allowed",
+      "Points system applies",
+      "Multiple rounds",
+      "Winner by ranking"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Startup Pitch Competition",
+    "description": "Participants present innovative startup ideas to a panel of judges, simulating real-world investor pitches. It enhances entrepreneurial thinking and business skills.",
+    "rules": [
+      "Individual or team",
+      "Time limit: 8 minutes",
+      "PPT allowed",
+      "Original idea required",
+      "Judging on feasibility"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Circuit Debugging",
+    "description": "Participants identify and fix errors in electronic circuits. This event tests practical knowledge, problem-solving skills, and understanding of electronics concepts.",
+    "rules": [
+      "Individual participation",
+      "Time limit applies",
+      "No external help",
+      "Tools provided",
+      "Winner by accuracy"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Sports Quiz",
+    "description": "A quiz competition focused on sports knowledge including history, players, and major events. It encourages awareness and quick thinking among participants.",
+    "rules": [
+      "Team of 2",
+      "Multiple rounds",
+      "No mobile usage",
+      "Quizmaster decision final",
+      "Winner by points"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Database Design Challenge",
+    "description": "Participants design efficient database schemas for real-world applications, focusing on normalization, relationships, and optimization.",
+    "rules": [
+      "Individual or team",
+      "Given problem statement",
+      "Use ER diagrams",
+      "Explain design",
+      "Judged on efficiency"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Web Development Contest",
+    "description": "Build a responsive and functional website using modern technologies, showcasing frontend and backend skills.",
+    "rules": [
+      "Team of 2-3",
+      "Time limit applies",
+      "Original project",
+      "Responsive design required",
+      "Judging on UI + functionality"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Algorithm Design Contest",
+    "description": "Solve complex algorithmic problems focusing on optimization, logic, and performance.",
+    "rules": [
+      "Individual participation",
+      "Time-based",
+      "Code submission required",
+      "No plagiarism",
+      "Winner by accuracy + speed"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Software Testing Challenge",
+    "description": "Identify bugs and test cases in given software modules, improving debugging and QA skills.",
+    "rules": [
+      "Individual/team",
+      "Find maximum bugs",
+      "Write test cases",
+      "Time limit applies",
+      "Winner by accuracy"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Mini Project Expo",
+    "description": "Students present their academic or personal software projects, demonstrating innovation and technical knowledge.",
+    "rules": [
+      "Individual/team",
+      "Working model required",
+      "Explain functionality",
+      "Original idea preferred",
+      "Judging on innovation"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Cyber Security Challenge",
+    "description": "Participants solve security-related problems like ethical hacking, encryption, and vulnerability detection.",
+    "rules": [
+      "Individual participation",
+      "No illegal activity",
+      "Given scenarios only",
+      "Time-based",
+      "Winner by score"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Tech Presentation",
+    "description": "Present a topic on emerging technologies like AI, Blockchain, or Cloud Computing.",
+    "rules": [
+      "Individual",
+      "Time limit: 10 min",
+      "PPT allowed",
+      "Clarity important",
+      "Judged on knowledge"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "App UI Clone Challenge",
+    "description": "Recreate the UI of popular apps to test frontend and design skills.",
+    "rules": [
+      "Individual/team",
+      "Choose any app",
+      "Accuracy matters",
+      "Time limit",
+      "Judging on similarity"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Data Analytics Challenge",
+    "description": "Analyze datasets and extract meaningful insights using tools like Python, Excel, or Power BI.",
+    "rules": [
+      "Individual/team",
+      "Dataset provided",
+      "Visualization required",
+      "Explain insights",
+      "Judged on accuracy"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Resume Building Workshop Competition",
+    "description": "Participants create professional resumes and compete based on structure, clarity, and impact.",
+    "rules": [
+      "Individual",
+      "Follow format",
+      "No fake data",
+      "Clarity important",
+      "Judged by experts"
+    ]
+  },
+  
+  {
+    "id": 41,
+    "title": "Full Stack Development Challenge",
+    "description": "Participants build a complete web application including frontend, backend, and database integration. This event tests end-to-end development skills and real-world application building ability.",
+    "rules": [
+      "Team of 2-4",
+      "Working project required",
+      "Frontend + Backend mandatory",
+      "Original idea only",
+      "Judging on functionality and UI"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "API Development Contest",
+    "description": "Design and develop RESTful APIs for given problem statements. Focus is on clean architecture, scalability, and performance.",
+    "rules": [
+      "Individual/team",
+      "REST API required",
+      "Proper endpoints",
+      "JSON response format",
+      "Judged on structure and efficiency"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Cloud Deployment Challenge",
+    "description": "Participants deploy applications on cloud platforms like AWS, Azure, or Firebase, showcasing DevOps and deployment skills.",
+    "rules": [
+      "Individual/team",
+      "Live deployment required",
+      "Use any cloud platform",
+      "Explain architecture",
+      "Judging on performance"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Machine Learning Mini Challenge",
+    "description": "Build simple ML models to solve prediction or classification problems using real datasets.",
+    "rules": [
+      "Individual/team",
+      "Dataset provided",
+      "Model explanation required",
+      "Accuracy matters",
+      "Judging on results"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Code Optimization Contest",
+    "description": "Participants improve inefficient code to make it faster and more optimized, focusing on performance and memory usage.",
+    "rules": [
+      "Individual",
+      "Given code only",
+      "Optimize logic",
+      "Time limit applies",
+      "Winner by best performance"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Open Source Contribution Challenge",
+    "description": "Students contribute to open-source projects by fixing bugs or adding features, promoting collaborative development.",
+    "rules": [
+      "Individual/team",
+      "Valid GitHub PR required",
+      "Original contribution",
+      "No spam commits",
+      "Judged on impact"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Tech Poster Presentation",
+    "description": "Participants present technical concepts using posters, combining design and technical knowledge.",
+    "rules": [
+      "Individual",
+      "Poster required",
+      "Explain clearly",
+      "Topic must be technical",
+      "Judging on clarity"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Startup Idea Pitch",
+    "description": "Students pitch innovative startup ideas focusing on problem-solving, scalability, and business model.",
+    "rules": [
+      "Individual/team",
+      "Pitch within 5-7 minutes",
+      "Problem + solution required",
+      "No copied ideas",
+      "Judged by panel"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Version Control Challenge",
+    "description": "Test knowledge of Git and GitHub through tasks like branching, merging, and resolving conflicts.",
+    "rules": [
+      "Individual",
+      "Git commands only",
+      "Complete given tasks",
+      "No external help",
+      "Winner by completion speed"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "System Design Challenge",
+    "description": "Participants design scalable systems like social media apps or e-commerce platforms, focusing on architecture and efficiency.",
+    "rules": [
+      "Individual/team",
+      "Draw system architecture",
+      "Explain components",
+      "Scalability required",
+      "Judged on design quality"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Treasure Hunt",
+    "description": "Teams solve clues and complete tasks across the campus to find the final treasure. This game builds teamwork, problem-solving, and quick decision-making skills while keeping the excitement high.",
+    "rules": [
+      "Team of 4-6 members",
+      "Follow clues in order",
+      "No skipping locations",
+      "No external help or internet",
+      "Time-based completion",
+      "First team to reach final point wins",
+      "Organizers' decisions are final"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Dumb Charades Battle",
+    "description": "Teams guess movie or activity names acted out silently by their teammates. It’s a fun game that tests creativity, communication, and quick thinking.",
+    "rules": [
+      "Team of 3-5 members",
+      "No speaking or lip movement",
+      "Use gestures only",
+      "Time limit: 1 minute per round",
+      "No spelling in air",
+      "Correct guess earns points",
+      "Team with highest score wins"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Relay Fun Race",
+    "description": "A multi-stage race where each team member completes a fun task before passing to the next member, combining speed, coordination, and entertainment.",
+    "rules": [
+      "Team of 4 members",
+      "Each member completes one task",
+      "Tasks include hopping, balancing, etc.",
+      "Must pass baton properly",
+      "No cheating or skipping",
+      "Fastest team wins",
+      "Referee decision final"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Balloon Burst Challenge",
+    "description": "Teams compete to burst balloons using creative methods, making it a high-energy and laughter-filled activity.",
+    "rules": [
+      "Team of 3-5 members",
+      "No hands allowed (use body only)",
+      "Burst assigned number of balloons",
+      "Time limit applies",
+      "No sharp objects allowed",
+      "Team finishing first wins",
+      "Follow safety rules"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Tug of War",
+    "description": "A classic strength-based team game where two teams pull against each other to test power, coordination, and unity.",
+    "rules": [
+      "Equal team size",
+      "No sitting or wrapping rope",
+      "Pull on whistle signal",
+      "Best of 3 rounds",
+      "Crossing center line loses",
+      "Proper footwear required",
+      "Referee decision final"
+    ]
+  },
+
+  {
+    "id": 56,
+    "title": "Quiz Relay",
+    "description": "A hybrid academic + fun event where each team member answers a question in sequence. Combines knowledge, speed, and teamwork under pressure.",
+    "rules": [
+      "Team of 4 members",
+      "Each member answers one question per round",
+      "Questions from tech, GK, and academics",
+      "No passing questions",
+      "Time limit: 30 seconds per question",
+      "Correct answer = points",
+      "Highest score wins"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Debugging Race",
+    "description": "Teams compete to find and fix errors in given code snippets. It’s fast-paced and tests coding knowledge with teamwork.",
+    "rules": [
+      "Team of 2-3 members",
+      "Given buggy code",
+      "Fix maximum errors",
+      "No internet usage",
+      "Time limit applies",
+      "Points for each correct fix",
+      "Winner by highest score"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Tech Pictionary",
+    "description": "A fun drawing game where participants sketch technical terms and teammates guess them. Blends creativity with technical knowledge.",
+    "rules": [
+      "Team of 3-5 members",
+      "Draw given tech term",
+      "No writing words",
+      "Time limit: 1 minute",
+      "Correct guess earns points",
+      "Rotate drawer each round",
+      "Highest score wins"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Rapid Fire Coding",
+    "description": "Quick coding questions where teams must write logic or output instantly. Tests speed, basics, and coordination.",
+    "rules": [
+      "Team of 2 members",
+      "Short coding questions",
+      "Answer verbally or on paper",
+      "No IDE required",
+      "Time per question: 20 seconds",
+      "Correct answer = points",
+      "Winner by score"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "IT Treasure Hunt",
+    "description": "A tech-based treasure hunt where clues are hidden in codes, algorithms, or QR-based puzzles across campus.",
+    "rules": [
+      "Team of 4 members",
+      "Solve coding/logic clues",
+      "Use provided hints only",
+      "No external help",
+      "Follow sequence strictly",
+      "Time-based completion",
+      "First team wins"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Group Discussion Battle",
+    "description": "Teams discuss trending technical or social topics, judged on communication, knowledge, and teamwork.",
+    "rules": [
+      "Team of 4-6 members",
+      "Topic given on spot",
+      "Time limit: 10 minutes",
+      "Everyone must participate",
+      "No interruptions",
+      "Judged on clarity and points",
+      "Best team wins"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Poster + Presentation Combo",
+    "description": "Teams design a poster and present a concept, combining creativity with academic understanding.",
+    "rules": [
+      "Team of 2-3 members",
+      "Poster must be original",
+      "Presentation: 5 minutes",
+      "Explain concept clearly",
+      "No copied content",
+      "Judging on creativity + knowledge",
+      "Top score wins"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Memory Matrix Challenge",
+    "description": "Teams observe a grid of items (codes, symbols, or terms) and recall them accurately. Fun + brain training.",
+    "rules": [
+      "Team of 3 members",
+      "Observe for 1 minute",
+      "Recall within time",
+      "No writing during observation",
+      "Points for correct recall",
+      "Multiple rounds",
+      "Highest score wins"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Startup Simulation Game",
+    "description": "Teams simulate running a startup by making decisions on product, marketing, and budget in real-time scenarios.",
+    "rules": [
+      "Team of 4 members",
+      "Given startup scenario",
+      "Make decisions each round",
+      "Points based on outcomes",
+      "No external help",
+      "Judged on strategy",
+      "Best performing team wins"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Code + Act",
+    "description": "A unique event where one member solves a coding problem while another explains it through acting or gestures to the team.",
+    "rules": [
+      "Team of 3 members",
+      "One codes, one acts, one guesses",
+      "No speaking during acting",
+      "Time limit applies",
+      "Correct guess = points",
+      "Rotate roles",
+      "Highest score wins"
+    ]
+  },
+  
+  {
+    "id": 66,
+    "title": "Mini Project Expo",
+    "description": "Students showcase their academic mini projects, explaining concepts, implementation, and real-world applications. Encourages innovation and presentation skills.",
+    "rules": [
+      "Individual or team (max 3)",
+      "Working model/project required",
+      "Explain architecture clearly",
+      "No copied projects",
+      "Presentation: 5-7 minutes",
+      "Judged on innovation and clarity",
+      "Top projects win"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Research Paper Presentation",
+    "description": "Participants present research ideas or papers on technical topics, promoting analytical thinking and academic exploration.",
+    "rules": [
+      "Individual/team",
+      "Original research preferred",
+      "PPT required",
+      "Time limit: 8 minutes",
+      "Q&A round included",
+      "No plagiarism",
+      "Judging on depth and clarity"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Database Design Challenge",
+    "description": "Teams design efficient database schemas for real-world problems, focusing on normalization and relationships.",
+    "rules": [
+      "Team of 2-3",
+      "Problem statement provided",
+      "ER diagram required",
+      "Explain relationships",
+      "No internet help",
+      "Judged on design efficiency",
+      "Best schema wins"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Algorithm Design Contest",
+    "description": "Participants design algorithms to solve complex problems, focusing on logic, efficiency, and optimization.",
+    "rules": [
+      "Individual",
+      "Write algorithm steps",
+      "Time limit applies",
+      "Explain complexity",
+      "No external help",
+      "Judged on logic and efficiency",
+      "Top solutions win"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Software Testing Challenge",
+    "description": "Teams test given applications to find bugs and suggest improvements, simulating real QA processes.",
+    "rules": [
+      "Team of 2-3",
+      "Given software/app",
+      "Find maximum bugs",
+      "Document issues clearly",
+      "Time limit applies",
+      "Judged on accuracy",
+      "Highest valid bugs wins"
+    ]
+  },
+  
+  {
+    "id": 71,
+    "title": "Live Coding Battle",
+    "description": "Live Coding Battle is an intense technical competition where participants are required to solve coding problems in real time while explaining their approach to an audience or judges. This activity simulates real-world technical interviews and enhances both coding skills and communication ability. Participants must think quickly, debug efficiently, and maintain clarity under pressure, making it a complete test of programming confidence and problem-solving mindset.",
+    "rules": [
+      "Individual participation only",
+      "Problem will be given on the spot",
+      "Participants must explain logic while coding",
+      "Time limit: 15–20 minutes",
+      "Judged on correctness, efficiency, and explanation clarity"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Bug Hunt Arena",
+    "description": "Bug Hunt Arena is a practical debugging competition where participants are given a faulty codebase or application containing multiple hidden bugs. The goal is to identify, analyze, and fix as many issues as possible within the given time. This activity mimics real software development scenarios and helps students improve debugging skills, attention to detail, and understanding of code structure while working under time pressure.",
+    "rules": [
+      "Team of 2–3 members allowed",
+      "Codebase with bugs will be provided",
+      "Each bug must be explained before fixing",
+      "Time limit: 30–45 minutes",
+      "Winner based on number of correctly fixed bugs"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Tech Debate Clash",
+    "description": "Tech Debate Clash is an intellectual competition where participants debate on trending technology topics such as Artificial Intelligence, Cybersecurity, or Cloud Computing. It encourages critical thinking, research skills, and the ability to present logical arguments effectively. Students gain confidence in public speaking while learning to defend their ideas and challenge opposing viewpoints in a structured and respectful environment.",
+    "rules": [
+      "Team of 2 members",
+      "Topics will be assigned randomly",
+      "Each team gets fixed speaking time",
+      "No interruptions allowed",
+      "Judged on arguments, clarity, and confidence"
+    ]
+  },
+  
+  {
+    "id": 74,
+    "title": "Mini Hackathon Sprint",
+    "description": "Mini Hackathon Sprint is a fast-paced development challenge where participants collaborate to build a functional prototype within a limited timeframe. It encourages teamwork, creativity, and rapid problem-solving as students brainstorm ideas, divide tasks, and execute solutions efficiently. This activity simulates real startup environments where innovation and execution speed are equally important.",
+    "rules": [
+      "Team of 2–4 members",
+      "Theme will be provided",
+      "Time limit: 4–6 hours",
+      "Working prototype must be submitted",
+      "Judged on innovation, usability, and execution"
+    ]
+  },
+  {
+    "id": 75,
+    "title": "UI/UX Design Challenge",
+    "description": "UI/UX Design Challenge focuses on creating user-friendly and visually appealing digital interfaces. Participants are given a problem statement and must design an intuitive solution that enhances user experience. This activity helps students develop design thinking, creativity, and an understanding of user behavior, which are essential skills in modern application development.",
+    "rules": [
+      "Individual or team of 2",
+      "Design tools allowed (Figma, Adobe XD, etc.)",
+      "Theme/problem statement provided",
+      "Time limit: 2–3 hours",
+      "Judged on creativity, usability, and design clarity"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Algorithm Relay Race",
+    "description": "Algorithm Relay Race is a unique team-based coding event where each member contributes to solving a problem step-by-step. One participant starts the solution, and others continue building on it, making teamwork and communication crucial. This activity strengthens logical thinking, collaboration, and the ability to understand and extend someone else's code efficiently.",
+    "rules": [
+      "Team of 3–4 members",
+      "Each member codes for limited time (5–10 min)",
+      "No restarting from scratch",
+      "Time limit: 30–45 minutes",
+      "Judged on final output and teamwork"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Tech Quiz Marathon",
+    "description": "Tech Quiz Marathon is a multi-round quiz competition covering programming, general technology, current IT trends, and basic computer science concepts. It enhances knowledge, quick thinking, and decision-making skills. The event becomes more challenging with each round, keeping participants engaged and competitive throughout.",
+    "rules": [
+      "Team of 2 members",
+      "Multiple rounds (MCQ, rapid fire, etc.)",
+      "No mobile usage allowed",
+      "Negative marking in some rounds",
+      "Winner based on highest score"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "App Idea Pitch",
+    "description": "App Idea Pitch allows participants to present innovative application ideas that solve real-world problems. Students must clearly explain the concept, target audience, features, and potential impact. This activity enhances creativity, presentation skills, and entrepreneurial thinking, making it ideal for aspiring developers and startup enthusiasts.",
+    "rules": [
+      "Individual or team of 2–3",
+      "Pitch time: 5–7 minutes",
+      "Use of PPT or demo allowed",
+      "Focus on originality and feasibility",
+      "Judged on idea, clarity, and presentation"
+    ]
+  },
+  
+  {
+    "id": 79,
+    "title": "Code Optimization Challenge",
+    "description": "In this competition, participants are given inefficient or lengthy code and must optimize it for better performance and readability. The focus is on improving execution speed, reducing complexity, and writing clean code. This activity helps students understand real-world coding practices where efficiency and maintainability are critical.",
+    "rules": [
+      "Individual participation",
+      "Code will be provided",
+      "Must improve time/space complexity",
+      "Time limit: 30 minutes",
+      "Judged on optimization and readability"
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Database Design Contest",
+    "description": "Participants are tasked with designing a structured and efficient database for a given real-world scenario. This activity enhances understanding of data modeling, relationships, normalization, and query optimization. It is ideal for developing backend and system design thinking.",
+    "rules": [
+      "Individual or team of 2",
+      "Problem statement provided",
+      "ER diagram required",
+      "Time limit: 1–2 hours",
+      "Judged on structure and scalability"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Rapid Fire Coding",
+    "description": "Rapid Fire Coding is a fast-paced event where participants solve multiple small coding problems in quick succession. It improves speed, accuracy, and familiarity with basic programming concepts under pressure.",
+    "rules": [
+      "Individual participation",
+      "Multiple short questions",
+      "Strict time per question",
+      "No skipping backward",
+      "Winner based on correct answers"
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Tech Poster Presentation",
+    "description": "Participants create and present posters on emerging technologies such as AI, Blockchain, or Cybersecurity. This activity encourages research, creativity, and the ability to explain complex topics in a simple and visual manner.",
+    "rules": [
+      "Individual or team of 2",
+      "Poster must be original",
+      "Presentation time: 5 minutes",
+      "Judged on content and clarity",
+      "No plagiarism allowed"
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Startup Simulation Game",
+    "description": "This activity simulates a startup environment where teams must build a business idea, plan execution, and present growth strategies. It develops entrepreneurial thinking, teamwork, and decision-making skills.",
+    "rules": [
+      "Team of 3–5 members",
+      "Business idea must be unique",
+      "Presentation required",
+      "Time limit: 2 hours prep",
+      "Judged on innovation and feasibility"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Technical Treasure Hunt",
+    "description": "A fun and engaging activity where participants solve technical clues related to programming, logic, or IT concepts to move forward. It combines learning with excitement and teamwork.",
+    "rules": [
+      "Team of 3–4 members",
+      "Each clue unlocks next level",
+      "No external help allowed",
+      "Time based competition",
+      "Winner is first to finish"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Code Reverse Engineering",
+    "description": "Participants are given output or compiled logic and must reconstruct the original code or logic behind it. This enhances analytical thinking and deep understanding of programming structures.",
+    "rules": [
+      "Individual participation",
+      "Problem statement provided",
+      "No internet usage",
+      "Time limit: 30–45 minutes",
+      "Judged on accuracy"
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Group Discussion (Tech Topics)",
+    "description": "Students participate in structured group discussions on trending IT topics. It improves communication, awareness, and critical thinking while encouraging collaborative learning.",
+    "rules": [
+      "Group of 6–8 participants",
+      "Topic given on spot",
+      "Equal participation expected",
+      "No interruptions",
+      "Judged on clarity and confidence"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "Wireframe Building Challenge",
+    "description": "Participants design basic layouts (wireframes) for apps or websites based on a given idea. This activity focuses on structure, usability, and user flow rather than visual design.",
+    "rules": [
+      "Individual or team of 2",
+      "Use paper or tools",
+      "Time limit: 1 hour",
+      "Focus on layout and usability",
+      "Judged on clarity and logic"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "IT Meme Creation",
+    "description": "A fun activity where participants create memes related to programming, college life, or IT culture. It encourages creativity while connecting technical knowledge with humor.",
+    "rules": [
+      "Individual participation",
+      "Original content only",
+      "No offensive material",
+      "Submit within time limit",
+      "Judged on creativity and relevance"
+    ]
+  }
+]
